@@ -1,0 +1,29 @@
+SafeKid Parent - Secure Dashboard 🛡️
+SafeKid Parent is the command center of the Safe Tech safety ecosystem. It provides parents with real-time, encrypted alerts and a professional interface to monitor their child's digital safety without compromising privacy.
+
+✨ Key Features
+Real-Time Live Alerts Feed: Instantly receive notifications when high-risk keywords or grooming attempts are detected on the child's device.
+
+End-to-End Decryption: Automatically decrypts AES-protected messages received from the Child app using a shared secret key, ensuring that even Safe Tech developers cannot read the data on the server.
+
+Advanced Device Management:
+
+Dynamic Pairing: Generate unique 6-digit codes to link new devices securely.
+
+History Control: Dedicated "Clear Alert History" to wipe dashboard logs while keeping the device linked.
+
+One-Tap Disconnect: Instantly remove device pairing and all associated data for full reset.
+
+Visual Evidence: View synchronized screenshots captured during threat detection with professional UI formatting.
+
+🚀 Technical Stack
+Language: Kotlin.
+
+Framework: Android Jetpack Compose (Modern Declarative UI).
+
+Backend: Firebase Realtime Database for instant synchronization.
+
+Encryption: AES-256 Decryption engine for data sovereignty.
+
+🔒 Privacy Commitment
+The Parent app is designed with a Zero-Knowledge Architecture. By performing decryption locally on the parent's device, Safe Tech ensures that sensitive safety data remains between the parent and the child only.
