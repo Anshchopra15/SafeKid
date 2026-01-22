@@ -1,0 +1,26 @@
+SafeKid Child - Protection Layer 🛡️
+SafeKid is a sophisticated parental monitoring and safety application developed under the Safe Tech umbrella. It is designed to protect children from online grooming, cyber-bullying, and digital threats using real-time threat detection and end-to-end encryption.
+
+✨ Key Features
+Intelligent Threat Detection: Uses Android Accessibility Services to monitor screen content for high-risk keywords like "blackmail," "meet me," and "secret".
+
+Zero-Knowledge Privacy (AES-256): Implements End-to-End Encryption so that sensitive messages are garbled on the server; only the linked Parent App can decrypt and read them.
+
+Automatic Evidence Capture: Automatically takes a screenshot when a potential threat is detected and securely uploads it to Firebase.
+
+Selective Monitoring: Built-in privacy filters to exclude sensitive apps like Google Chrome, System Settings, and Photos gallery.
+
+🚀 Technical Stack
+Language: Kotlin.
+
+Framework: Android Jetpack (Compose for UI).
+
+Database: Firebase Realtime Database.
+
+Security: AES (Advanced Encryption Standard) for message privacy.
+
+
+Grant Overlay/Display over other apps permission for background processing.
+
+🔒 Privacy & Ethics
+SafeKid is built on the principle of "Safety without Surveillance." By using AES Encryption, we ensure that even the developers of Safe Tech cannot access the private conversations of the users.
